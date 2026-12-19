@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gratwind | Drei Beispielseiten, drei Pakete</title>
+  <meta name="description" content="Dieselbe Regenjacke auf drei Websites: Basic, Mittel und Premium. Beispiele von Felix Bettenworth.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231F2225'/%3E%3Cpath d='M5 23 12 12l4 6 4-9 7 14z' fill='%23E2552B'/%3E%3C/svg%3E">
+  <style>
+    @font-face { font-family: "Anybody"; src: url(schriften/anybody.woff2) format("woff2"); font-weight: 100 900; font-stretch: 50% 150%; font-display: swap; }
+    @font-face { font-family: "Rethink Sans"; src: url(schriften/rethink.woff2) format("woff2"); font-weight: 400 800; font-display: swap; }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: #F2F1EC; color: #1F2225; font: 400 1.0625rem/1.6 "Rethink Sans", system-ui, sans-serif; }
+    a { color: inherit; }
+    :focus-visible { outline: 3px solid #E2552B; outline-offset: 4px; border-radius: 6px; }
+    .seite { max-width: 1240px; margin: 0 auto; padding: clamp(40px, 8vh, 90px) clamp(20px, 5vw, 60px) 60px; }
+    .marke { display: flex; align-items: center; gap: 10px; font: 850 1.3rem/1 "Anybody", sans-serif; font-stretch: 110%; }
+    .marke svg { width: 34px; height: 21px; }
+    h1 { margin: 40px 0 0; max-width: 15ch; font: 850 clamp(2.6rem, 6.5vw, 5.4rem)/.92 "Anybody", sans-serif; font-stretch: 78%; letter-spacing: -.01em; }
+    .einleitung { margin: 20px 0 0; max-width: 58ch; color: #4A5056; }
+    .stufen { margin: 56px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr 1.25fr; gap: 20px; align-items: stretch; }
+    .stufe a { display: flex; flex-direction: column; height: 100%; text-decoration: none; border-radius: 18px; overflow: hidden; background: #fff; transition: transform .3s cubic-bezier(.2,.7,.2,1); }
+    .stufe a:hover { transform: translateY(-4px); }
+    .bild { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #D9DDD8; }
+    .bild img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .text { padding: 22px 24px 26px; display: grid; gap: 10px; flex: 1; align-content: start; }
+    .text h2 { margin: 0; font: 800 2rem/1 "Anybody", sans-serif; font-stretch: 85%; }
+    .text p { margin: 0; color: #4A5056; }
+    .text ul { margin: 4px 0 0; padding-left: 1.1em; color: #3A3F44; font-size: .95rem; }
+    .oeffnen { margin-top: auto; padding-top: 10px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+    .premium a { background: #1F2225; color: #F2F1EC; }
+    .premium .text p, .premium .text ul { color: rgba(242,241,236,.8); }
+    .premium .bild::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(31,34,37,.6), transparent 50%); }
+    .fuss { margin-top: 60px; font-size: .9rem; color: #5A6066; max-width: 80ch; }
+    @media (max-width: 900px) { .stufen { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) { .stufe a { transition: none; } }
+  </style>
+</head>
+<body>
+  <main class="seite">
+    <div class="marke"><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M1 22 12 6l6 8 6-12 15 20z" fill="#E2552B"/></svg>Gratwind</div>
+    <h1>Eine Regenjacke, drei Websites.</h1>
+    <p class="einleitung">Dieselbe Marke, dasselbe Produkt, dieselben Bilder. Der Unterschied liegt darin, wie viel die Seite selbst erzählt. Öffne alle drei und scroll einmal durch.</p>
+    <ul class="stufen">
+      <li class="stufe">
+        <a href="basic/">
+          <div class="bild"><img src="bilder/gipfel.avif" alt="" width="1920" height="1080"></div>
+          <div class="text">
+            <h2>Basic</h2>
+            <p>Hell, klar und schnell. Alles Wichtige auf einer Seite.</p>
+            <ul><li>Startbild, Produkt, Vorteile, Galerie</li><li>Technische Daten, Stimmen, Newsletter</li><li>Sanftes Einblenden beim Scrollen</li></ul>
+            <span class="oeffnen">Basic ansehen</span>
+          </div>
+        </a>
+      </li>
+      <li class="stufe">
+        <a href="mittel/">
+          <div class="bild"><img src="bilder/kapuze.avif" alt="" width="1000" height="1250"></div>
+          <div class="text">
+            <h2>Mittel</h2>
+            <p>Lebendiger, mit Video und Dingen zum Anklicken.</p>
+            <ul><li>Video im Startbild</li><li>Jacke bleibt stehen, Merkmale ziehen vorbei</li><li>Farbwahl, Größen, Warenkorb</li><li>Vergleich, Zähler, Fragen zum Aufklappen</li></ul>
+            <span class="oeffnen">Mittel ansehen</span>
+          </div>
+        </a>
+      </li>
+      <li class="stufe premium">
+        <a href="premium/">
+          <div class="bild"><img src="bilder/wald.avif" alt="" width="1920" height="1080"></div>
+          <div class="text">
+            <h2>Premium</h2>
+            <p>Eine Reise vom Gipfel bis zur Hütte, gesteuert durch dein Scrollen.</p>
+            <ul><li>Kamera zieht vom Gipfel zurück, dann durch die Wolken in den Wald</li><li>Regen über der ganzen Seite, Wind folgt der Maus</li><li>Stofflagen fliegen auseinander, Wetterlabor mit Regen, Sturm und Schnee</li><li>Kamerafahrt zu den Details, Konfigurator</li></ul>
+            <span class="oeffnen">Premium ansehen</span>
+          </div>
+        </a>
+      </li>
+    </ul>
+    <p class="fuss">Gratwind gibt es nicht. Alle drei Seiten sind Beispiele von <a href="https://flx-357.github.io/PersonalWebsite-Neu/">Felix Bettenworth</a>. Fotos und Videos sind mit KI erstellt (Nano Banana 3 und Happy Wan über Higgsfield). Warenkorb und Formulare verschicken nichts.</p>
+  </main>
+</body>
+</html>

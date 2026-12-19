@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gratwind Kaltfront 3L | Für Tage, an denen andere umdrehen</title>
+  <meta name="description" content="Kaltfront 3L, die Hardshell-Jacke von Gratwind aus Sonthofen. Beispielseite, Paket Premium.">
+  <meta name="theme-color" content="#101315">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23101315'/%3E%3Cpath d='M5 23 12 12l4 6 4-9 7 14z' fill='%23E2552B'/%3E%3C/svg%3E">
+  <link rel="preload" href="../schriften/anybody.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="video/gipfel/000.avif" as="image">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+  <canvas id="regen" aria-hidden="true"></canvas>
+
+  <header class="kopf" id="kopf">
+    <a class="marke" href="#gipfel" aria-label="Gratwind, zum Anfang">
+      <svg viewBox="0 0 40 24" aria-hidden="true"><path d="M1 22 12 6l6 8 6-12 15 20z"/></svg>
+      <span>Gratwind</span>
+    </a>
+    <div class="hoehe" id="hoehe" aria-hidden="true">
+      <span class="hoehe-zahl"><b id="hoeheZahl">2.962</b> m</span>
+      <span class="hoehe-ort" id="hoeheOrt">Gipfel</span>
+    </div>
+    <a class="knopf knopf-klein" href="#konfigurator">Konfigurieren <span class="korb" id="korb" aria-label="Artikel im Warenkorb">0</span></a>
+  </header>
+
+  <main id="inhalt">
+
+    <!-- 1 Gipfel: Kamera zieht zurück -->
+    <section class="szene gipfel" id="gipfel" data-szene="gipfel" data-bilder="120" data-ordner="video/gipfel" aria-labelledby="titel">
+      <div class="buehne">
+        <img class="standbild" src="video/gipfel/000.avif" alt="Eine Person in oranger Jacke steht im Sturm auf einem Gipfel. Beim Scrollen zieht die Kamera zurück, bis die Person auf dem riesigen Berg kaum noch zu sehen ist." width="1280" height="720">
+        <canvas class="film" aria-hidden="true"></canvas>
+        <div class="schleier"></div>
+        <div class="satz satz-start" data-ab="-1" data-bis=".16">
+          <h1 id="titel" class="wind">Kaltfront 3L</h1>
+          <p class="unter">Für Tage, an denen andere umdrehen.</p>
+          <p class="ki">Beispielseite. Fotos und Videos sind mit KI erstellt.</p>
+          <p class="hinweis"><span class="tropfen-zeichen" aria-hidden="true"></span>Scroll los. Es wird nass.</p>
+        </div>
+        <p class="satz gross" data-ab=".26" data-bis=".5">2.962 Meter. Wind mit 80 km/h. Der Regen kommt von der Seite.</p>
+        <p class="satz gross" data-ab=".56" data-bis=".84">Hier oben merkst du, ob deine Jacke nur gut aussieht.</p>
+        <div class="wolke" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- 2 Wald: Abstieg im Regen -->
+    <section class="szene wald" id="wald" data-szene="wald" data-bilder="120" data-ordner="video/wald" aria-label="Abstieg durch den Regenwald">
+      <div class="buehne">
+        <img class="standbild" src="../bilder/wald.avif" alt="Ein Wanderer in oranger Jacke geht auf einem nassen Pfad durch einen nebligen Fichtenwald im Regen." width="1920" height="1080" loading="lazy">
+        <canvas class="film" aria-hidden="true"></canvas>
+        <div class="schleier"></div>
+        <p class="satz gross" data-ab=".08" data-bis=".34">Vier Stunden Abstieg. Der Regen hört nicht auf.</p>
+        <p class="satz gross" data-ab=".42" data-bis=".68">Außen klatschnass. Innen trocken.</p>
+        <p class="satz gross" data-ab=".76" data-bis=".97">Wie das geht? Schau rein.</p>
+        <div class="wolke wolke-auf" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- 3 Drei Lagen -->
+    <section class="szene lagen" id="lagen" data-szene="lagen" aria-labelledby="lagenTitel">
+      <div class="buehne">
+        <div class="lagen-kopf">
+          <h2 id="lagenTitel" class="wind">Drei Lagen, verschweißt zu einer.</h2>
+        </div>
+        <canvas id="lagenBild" role="img" aria-label="Die drei Lagen der Jacke schweben übereinander. Regentropfen prallen von der oberen Lage ab, Dampf steigt von unten durch alle Lagen nach oben."></canvas>
+        <ol class="lagen-text">
+          <li data-lage="0"><h3>Außenstoff</h3><p>40 Denier Ripstop aus recyceltem Nylon. Wasser perlt ab, Fels kratzt vergeblich. Imprägniert ohne PFC.</p></li>
+          <li data-lage="1"><h3>Membran</h3><p>Ihre Poren sind 20.000-mal kleiner als ein Regentropfen und 700-mal größer als ein Dampfmolekül. Regen bleibt draußen, Schweiß geht raus.</p></li>
+          <li data-lage="2"><h3>Innenfutter</h3><p>Fein gestrickt. Klebt nicht auf der Haut, auch nicht im T-Shirt.</p></li>
+        </ol>
+        <div class="lagen-zahl" aria-live="off">
+          <p><b id="saeule">0</b> mm Wassersäule</p>
+          <p class="klein">Ab 10.000 mm gilt ein Stoff als wasserdicht.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Wetterlabor -->
+    <section class="szene labor" id="labor" data-szene="labor" aria-labelledby="laborTitel">
+      <div class="buehne">
+        <div class="labor-text">
+          <h2 id="laborTitel" class="wind">Dreh das Wetter auf.</h2>
+          <p>Wähl dein Wetter. Je weiter du scrollst, desto heftiger wird es. Mit der Maus oder dem Finger machst du Wind.</p>
+          <div class="wetter" role="radiogroup" aria-label="Wetter wählen">
+            <button type="button" role="radio" aria-checked="true" data-wetter="regen">Regen</button>
+            <button type="button" role="radio" aria-checked="false" data-wetter="sturm">Sturm</button>
+            <button type="button" role="radio" aria-checked="false" data-wetter="schnee">Schnee</button>
+          </div>
+          <dl class="messwerte">
+            <div><dt>Niederschlag</dt><dd><b id="mNieder">0</b> mm pro Stunde</dd></div>
+            <div><dt>Wind</dt><dd><b id="mWind">0</b> km/h</dd></div>
+            <div><dt>Innen</dt><dd><b>trocken</b></dd></div>
+          </dl>
+        </div>
+        <div class="labor-feld">
+          <img class="labor-jacke maskiert" src="../bilder/jacke-glut.avif" style="--maske:url(../bilder/jacke-glut-maske.png)" alt="Die Kaltfront 3L in Glut, Regen prasselt auf sie und perlt ab." width="900" height="1200">
+        </div>
+        <canvas id="laborWetter" aria-hidden="true"></canvas>
+      </div>
+    </section>
+
+    <!-- 5 Details: Kamera fährt heran -->
+    <section class="szene details" id="details" data-szene="details" aria-labelledby="detailsTitel">
+      <div class="buehne">
+        <h2 id="detailsTitel" class="details-titel wind">Gebaut von Leuten, die selbst nass werden.</h2>
+        <div class="details-rahmen">
+          <div class="details-kamera" id="kamera">
+            <img class="maskiert" src="../bilder/jacke-glut-gross.avif" style="--maske:url(../bilder/jacke-glut-gross-maske.png)" alt="Die Kaltfront 3L in Glut von vorn." width="1350" height="1800" loading="lazy">
+            <span class="ziel" id="ziel" aria-hidden="true"></span>
+          </div>
+        </div>
+        <ol class="details-liste">
+          <li data-punkt=".5,.11,2.6">
+            <img src="../bilder/kapuze.avif" alt="Eine Frau trägt die Kapuze über ihrem Kletterhelm, Regentropfen auf Stoff und Gesicht." width="1000" height="1250" loading="lazy">
+            <div><h3>Kapuze</h3><p>Passt über den Helm. Drei Kordeln, ein steifer Schirm. Sie dreht mit, wenn du den Kopf drehst.</p></div>
+          </li>
+          <li data-punkt=".5,.46,2.3">
+            <img src="../bilder/tropfen.avif" alt="Nahaufnahme: Wassertropfen perlen neben dem dichten Reißverschluss einer Brusttasche ab." width="1000" height="1250" loading="lazy">
+            <div><h3>Brusttaschen</h3><p>Hoch genug, dass Hüftgurt und Klettergurt sie nicht verdecken. Groß genug für eine Karte.</p></div>
+          </li>
+          <li data-punkt=".76,.53,2.6">
+            <img src="../bilder/belueftung.avif" alt="Ein Arm ist gehoben, der lange Reißverschluss unter der Achsel steht offen." width="1000" height="1250" loading="lazy">
+            <div><h3>Belüftung</h3><p>35 Zentimeter Reißverschluss unter jedem Arm. Im Aufstieg auf, im Wind zu.</p></div>
+          </li>
+          <li data-punkt=".88,.9,2.8">
+            <img src="../bilder/grat.avif" alt="Eine Person in oranger Jacke geht im Schneetreiben über einen verschneiten Grat." width="1000" height="1250" loading="lazy">
+            <div><h3>Bündchen</h3><p>Klett, der auch mit Handschuhen geht. Verstärkt, weil Fels sonst gewinnt.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6 Hütte -->
+    <section class="szene huette" id="huette" data-szene="huette" aria-labelledby="huetteTitel">
+      <div class="buehne">
+        <img class="huette-bild" src="../bilder/huette.avif" alt="Ein Wanderer sitzt in der nassen Jacke mit einer dampfenden Tasse vor einer Steinhütte, warmes Licht fällt aus dem Fenster." width="1800" height="1200" loading="lazy">
+        <div class="huette-licht" aria-hidden="true"></div>
+        <div class="huette-text">
+          <h2 id="huetteTitel" class="wind">Ankommen.</h2>
+          <p>Jacke an den Haken. Bis morgen ist sie trocken. Du auch.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 Konfigurator -->
+    <section class="konfigurator" id="konfigurator" aria-labelledby="konfTitel">
+      <div class="konf-bild" id="konfBild">
+        <img class="maskiert konf-jacke" data-farbe="glut" src="../bilder/jacke-glut.avif" style="--maske:url(../bilder/jacke-glut-maske.png)" alt="Kaltfront 3L in Glut" width="900" height="1200" loading="lazy">
+      </div>
+      <form class="konf-form" id="konfForm">
+        <h2 id="konfTitel" class="wind">Deine Kaltfront.</h2>
+        <p class="preis"><b>389 Euro</b> inklusive Mehrwertsteuer, Versand frei, 60 Tage Rückgabe.</p>
+
+        <fieldset class="farben">
+          <legend>Farbe: <span id="farbName">Glut</span></legend>
+          <label><input type="radio" name="farbe" value="glut" data-name="Glut" checked><span style="--f:#E2552B">Glut</span></label>
+          <label><input type="radio" name="farbe" value="gletscher" data-name="Gletscher"><span style="--f:#8DB6C9">Gletscher</span></label>
+          <label><input type="radio" name="farbe" value="basalt" data-name="Basalt"><span style="--f:#3A3F44">Basalt</span></label>
+        </fieldset>
+
+        <fieldset class="wahl">
+          <legend>Schnitt</legend>
+          <label><input type="radio" name="schnitt" value="damen" checked><span>Damen</span></label>
+          <label><input type="radio" name="schnitt" value="herren"><span>Herren</span></label>
+        </fieldset>
+
+        <fieldset class="wahl groessen">
+          <legend>Größe</legend>
+          <label><input type="radio" name="groesse" value="XS"><span>XS</span></label>
+          <label><input type="radio" name="groesse" value="S"><span>S</span></label>
+          <label><input type="radio" name="groesse" value="M" checked><span>M</span></label>
+          <label><input type="radio" name="groesse" value="L"><span>L</span></label>
+          <label><input type="radio" name="groesse" value="XL"><span>XL</span></label>
+          <label><input type="radio" name="groesse" value="XXL"><span>XXL</span></label>
+        </fieldset>
+
+        <button class="knopf knopf-gross" type="submit" id="inKorb">In den Warenkorb</button>
+        <p class="konf-meldung" id="konfMeldung" role="status"></p>
+      </form>
+    </section>
+
+    <!-- 8 Daten -->
+    <section class="daten" aria-labelledby="datenTitel">
+      <h2 id="datenTitel">Technische Daten</h2>
+      <dl class="daten-liste">
+        <div><dt>Material</dt><dd>3-Lagen-Laminat, Außenstoff 40 Denier Ripstop aus recyceltem Nylon</dd></div>
+        <div><dt>Wassersäule</dt><dd>28.000 mm</dd></div>
+        <div><dt>Atmungsaktivität</dt><dd>RET 4, je kleiner, desto besser</dd></div>
+        <div><dt>Gewicht</dt><dd>398 g in Herren M</dd></div>
+        <div><dt>Kapuze</dt><dd>helmtauglich, an drei Punkten einstellbar, verstärkter Schirm</dd></div>
+        <div><dt>Taschen</dt><dd>zwei Brusttaschen, mit Hüft- und Klettergurt erreichbar</dd></div>
+        <div><dt>Belüftung</dt><dd>35 cm unter jedem Arm, Zwei-Wege-Reißverschluss</dd></div>
+        <div><dt>Nähte</dt><dd>alle verschweißt und getaped</dd></div>
+        <div><dt>Imprägnierung</dt><dd>ohne PFC</dd></div>
+        <div><dt>Größen</dt><dd>XS bis XXL, Damen- und Herrenschnitt</dd></div>
+      </dl>
+      <div class="garantie">
+        <h3>Fünf Jahre Garantie. Reparatur ein Leben lang.</h3>
+        <p>Wenn etwas reißt, schick sie uns nach Sonthofen. Wir flicken sie zum Selbstkostenpreis, so oft du willst.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fuss">
+    <p><b>Gratwind gibt es nicht.</b> Diese Seite ist ein Beispiel (Paket Premium) von <a href="https://flx-357.github.io/PersonalWebsite-Neu/">Felix Bettenworth</a>. Fotos und Videos sind mit KI erstellt (Nano Banana 3 und Happy Wan über Higgsfield). Warenkorb und Formulare verschicken nichts.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kaltfront 3L Regenjacke von Gratwind (Beispielseite, Paket Mittel)</title>
+  <meta name="description" content="Kaltfront 3L: dreilagige Hardshell für Bergtouren. 28.000 mm Wassersäule, 398 g, helmtaugliche Kapuze. Beispielseite, Gratwind gibt es nicht.">
+  <meta name="theme-color" content="#1F2225">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231F2225'/%3E%3Cpath d='M4 23 10 13l4 5 6-10 5 8 3-3 2 10' fill='none' stroke='%23E2552B' stroke-width='2.6' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preload" href="../schriften/anybody.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../schriften/rethink.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="sprung" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="kopf" id="kopf">
+    <div class="innen kopf-innen">
+      <a class="logo" href="#oben" aria-label="Gratwind, nach oben">
+        <svg class="logo-zeichen" viewBox="0 0 34 20" aria-hidden="true"><path d="M1.5 18.5 8.5 7.5l4 5.2L19 2l6.4 10.4 3-3.4 4.1 9.5"/></svg>
+        <span class="logo-wort">Gratwind</span>
+      </a>
+
+      <nav class="hauptnav" id="hauptnav" aria-label="Hauptmenü">
+        <ul>
+          <li><a href="#merkmale">Merkmale</a></li>
+          <li><a href="#farben">Farben</a></li>
+          <li><a href="#vergleich">Vergleich</a></li>
+          <li><a href="#fragen">Fragen</a></li>
+        </ul>
+      </nav>
+
+      <div class="kopf-aktionen">
+        <button class="korb-knopf" type="button" id="korb-knopf" aria-expanded="false" aria-controls="korb-panel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+          <span class="korb-text">Warenkorb</span>
+          <span class="korb-zahl" id="korb-zahl"><span class="nur-vorlesen">Artikel im Warenkorb: </span><span id="korb-anzahl">0</span></span>
+        </button>
+        <button class="menue-knopf" type="button" id="menue-knopf" aria-expanded="false" aria-controls="hauptnav">Menü</button>
+      </div>
+    </div>
+
+    <div class="korb-panel" id="korb-panel" hidden>
+      <p class="korb-titel">Dein Demo-Warenkorb</p>
+      <p class="korb-leer" id="korb-leer">Noch leer. Unter <a href="#farben">Farben</a> kannst du eine Jacke auswählen.</p>
+      <ul class="korb-liste" id="korb-liste"></ul>
+      <p class="korb-notiz">Zur Kasse geht es hier nicht. Gratwind gibt es nicht, der Warenkorb zählt nur mit.</p>
+      <div class="korb-knoepfe">
+        <button type="button" class="knopf-leise" id="korb-leeren">Warenkorb leeren</button>
+        <button type="button" class="knopf-leise" id="korb-zu">Schließen</button>
+      </div>
+    </div>
+
+    <div class="fortschritt" aria-hidden="true"></div>
+  </header>
+
+  <main id="inhalt">
+    <!-- Startbild -->
+    <section class="start" id="oben" aria-labelledby="start-titel">
+      <div class="start-video-huelle">
+        <video class="start-video" autoplay muted loop playsinline poster="../bilder/gipfel.avif" aria-hidden="true">
+          <source src="../video/sturm.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="innen start-inhalt">
+        <p class="ki-zeile">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.2"/><path d="M10 9v5M10 6.2v.1"/></svg>
+          Beispielseite. Fotos und Videos sind mit KI erstellt.
+        </p>
+        <h1 class="titel start-titel" id="start-titel">
+          <span class="zeile"><span>Für Tage, an denen</span></span>
+          <span class="zeile"><span>andere umdrehen.</span></span>
+        </h1>
+        <p class="start-text">Kaltfront 3L. Die dreilagige Hardshell von Gratwind aus Sonthofen, für Grate, Graupel und den Abstieg im Dunkeln.</p>
+        <div class="start-kauf">
+          <p class="preis"><span class="preis-zahl">389 €</span><span class="preis-klein">inkl. MwSt.</span></p>
+          <a class="knopf" href="#farben">Farbe und Größe wählen</a>
+          <a class="text-link hell-link" href="#merkmale">Was sie kann</a>
+        </div>
+      </div>
+
+      <button class="video-knopf" type="button" id="video-knopf" hidden>Video anhalten</button>
+
+      <svg class="grat-kante" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 90V64l70-14 60 10 80-32 70 22 60-18 50 12 90-26 70 30 80-24 60 16 90-38 70 34 60-10 80 26 90-30 70 18 60-8 80 22 60-12 60 8v52Z"/>
+      </svg>
+    </section>
+
+    <!-- Kennzahlen -->
+    <section class="kennzahlen hell" aria-labelledby="kennzahlen-satz">
+      <div class="innen">
+        <h2 class="satz" id="kennzahlen-satz" data-reveal>
+          Die Kaltfront hält
+          <span class="mit-einheit"><span class="zahl" data-ziel="28000"><span class="nur-vorlesen">28.000</span><span class="zahl-platz" aria-hidden="true">28.000</span><span class="zahl-wert" aria-hidden="true">28.000</span></span>&nbsp;mm</span>
+          Wassersäule, wiegt
+          <span class="mit-einheit"><span class="zahl" data-ziel="398"><span class="nur-vorlesen">398</span><span class="zahl-platz" aria-hidden="true">398</span><span class="zahl-wert" aria-hidden="true">398</span></span>&nbsp;g</span>
+          in Herren M, lüftet über
+          <span class="mit-einheit"><span class="zahl" data-ziel="35"><span class="nur-vorlesen">35</span><span class="zahl-platz" aria-hidden="true">35</span><span class="zahl-wert" aria-hidden="true">35</span></span>&nbsp;cm</span>
+          unter jedem Arm und hat
+          <span class="mit-einheit"><span class="zahl" data-ziel="5"><span class="nur-vorlesen">5</span><span class="zahl-platz" aria-hidden="true">5</span><span class="zahl-wert" aria-hidden="true">5</span></span>&nbsp;Jahre</span>
+          Garantie.
+        </h2>
+        <div class="kennzahlen-text">
+          <p data-reveal>Gratwind gibt es seit 2011. Zwei Bergführer aus Sonthofen wollten eine Jacke, die am dritten Regentag noch so dicht ist wie am ersten. Genäht und repariert wird in Europa.</p>
+          <p data-reveal>Alle Nähte sind verschweißt und getaped, die Imprägnierung kommt ohne PFC aus. Und wenn doch mal was reißt, flicken wir die Jacke ein Leben lang zum Selbstkostenpreis.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Merkmale mit stehender Jacke -->
+    <section class="merkmale dunkel" id="merkmale" aria-labelledby="merkmale-titel">
+      <div class="innen merkmale-kopf">
+        <h2 class="titel" id="merkmale-titel" data-reveal>Drei Stellen, an denen Regenjacken sonst aufgeben.</h2>
+        <p class="einleitung" data-reveal>Im Laden ist jede Jacke dicht. Am Berg entscheidet es sich an der Kapuze, an den Taschen und unter den Armen.</p>
+      </div>
+
+      <div class="innen merkmale-buehne">
+        <div class="merkmale-jacke">
+          <div class="jacke-rahmen">
+            <img class="maske-glut" src="../bilder/jacke-glut.avif" width="900" height="1200" alt="Die Kaltfront 3L in Glut, von vorn: orange Hardshell mit Kapuze, zwei senkrechten Brusttaschen und Mittelreißverschluss">
+            <button class="punkt" type="button" data-index="0" style="--x: 50%; --y: 10%;"><span class="punkt-kern" aria-hidden="true"></span><span class="punkt-name">Kapuze</span></button>
+            <button class="punkt" type="button" data-index="1" style="--x: 42.2%; --y: 47%;"><span class="punkt-kern" aria-hidden="true"></span><span class="punkt-name">Taschen</span></button>
+            <button class="punkt" type="button" data-index="2" style="--x: 77%; --y: 47%;"><span class="punkt-kern" aria-hidden="true"></span><span class="punkt-name">Belüftung</span></button>
+          </div>
+        </div>
+
+        <div class="merkmale-liste">
+          <article class="merkmal" id="merkmal-kapuze" tabindex="-1">
+            <h3 class="titel">Kapuze, die über den Helm passt</h3>
+            <p>An drei Punkten einstellbar, mit verstärktem Schirm. Du drehst den Kopf, und die Kapuze dreht mit, statt dir die Sicht zu nehmen. Ohne Helm ziehst du sie so eng, dass der Wind sie nicht aufbläst.</p>
+            <ul class="fakten">
+              <li>Helmtauglich</li>
+              <li>3 Zugpunkte</li>
+              <li>Steifer Schirm</li>
+            </ul>
+            <figure class="merkmal-bild">
+              <img src="../bilder/kapuze.avif" width="1000" height="1250" loading="lazy" alt="Frau in oranger Jacke, die Kapuze über dem grauen Kletterhelm, im Nebel zwischen Felsblöcken">
+            </figure>
+          </article>
+
+          <article class="merkmal" id="merkmal-taschen" tabindex="-1">
+            <h3 class="titel">Brusttaschen über dem Gurt</h3>
+            <p>Zwei Taschen, so hoch gesetzt, dass Hüftgurt und Klettergurt sie nicht blockieren. Handy, Riegel und Karte bleiben erreichbar, auch wenn du gerade am Stand hängst. Die Reißverschlüsse sind wasserabweisend beschichtet.</p>
+            <ul class="fakten">
+              <li>2 Brusttaschen</li>
+              <li>Mit Gurt erreichbar</li>
+              <li>Beschichtete Zipper</li>
+            </ul>
+            <figure class="merkmal-bild">
+              <img src="../bilder/tropfen.avif" width="1000" height="1250" loading="lazy" alt="Nahaufnahme: Wassertropfen perlen auf orangem Stoff neben einem dunklen Reißverschluss ab">
+            </figure>
+          </article>
+
+          <article class="merkmal" id="merkmal-belueftung" tabindex="-1">
+            <h3 class="titel">35 Zentimeter Luft unter dem Arm</h3>
+            <p>Die Unterarmbelüftung hat einen Zwei-Wege-Reißverschluss. Im Aufstieg machst du sie auf, oben am Grat wieder zu, ohne die Jacke auszuziehen. Mit Handschuhen klappt das auch.</p>
+            <ul class="fakten">
+              <li>35 cm lang</li>
+              <li>Zwei-Wege-Zipper</li>
+              <li>Mit Handschuhen bedienbar</li>
+            </ul>
+            <figure class="merkmal-bild">
+              <img src="../bilder/belueftung.avif" width="1000" height="1250" loading="lazy" alt="Arm nach oben gestreckt, der Reißverschluss unter dem Arm ist offen, dahinter Nadelwald im Nebel">
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Farbwahl und Warenkorb -->
+    <section class="farben hell" id="farben" aria-labelledby="farben-titel">
+      <div class="buehne" data-farbe="glut">
+        <div class="buehne-licht" aria-hidden="true"></div>
+        <div class="buehne-jacken">
+          <img class="buehne-jacke maske-glut ist-aktiv" data-farbe="glut" src="../bilder/jacke-glut.avif" width="900" height="1200" alt="Kaltfront 3L in Glut, Orange">
+          <img class="buehne-jacke maske-gletscher" data-farbe="gletscher" src="../bilder/jacke-gletscher.avif" width="900" height="1200" alt="Kaltfront 3L in Gletscher, helles Blau" loading="lazy">
+          <img class="buehne-jacke maske-basalt" data-farbe="basalt" src="../bilder/jacke-basalt.avif" width="900" height="1200" alt="Kaltfront 3L in Basalt, Dunkelgrau" loading="lazy">
+        </div>
+      </div>
+
+      <div class="farben-inhalt">
+        <h2 class="titel" id="farben-titel" data-reveal>Drei Farben. Glut siehst du auch im Whiteout.</h2>
+        <form class="konfig" id="konfig" data-reveal>
+          <div class="konfig-kopf">
+            <p class="konfig-name">Kaltfront 3L</p>
+            <p class="konfig-preis">389 €</p>
+          </div>
+
+          <fieldset class="wahl">
+            <legend>Farbe <span class="wahl-wert" id="farbe-wert">Glut</span></legend>
+            <div class="farbfelder">
+              <label class="farbfeld">
+                <input type="radio" name="farbe" value="glut" checked>
+                <span class="farbfeld-tupfer" style="--c: #E2552B;" aria-hidden="true"></span>
+                <span class="nur-vorlesen">Glut</span>
+              </label>
+              <label class="farbfeld">
+                <input type="radio" name="farbe" value="gletscher">
+                <span class="farbfeld-tupfer" style="--c: #8DB6C9;" aria-hidden="true"></span>
+                <span class="nur-vorlesen">Gletscher</span>
+              </label>
+              <label class="farbfeld">
+                <input type="radio" name="farbe" value="basalt">
+                <span class="farbfeld-tupfer" style="--c: #3A3F44;" aria-hidden="true"></span>
+                <span class="nur-vorlesen">Basalt</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="wahl">
+            <legend>Schnitt</legend>
+            <div class="schnitte">
+              <label class="schnitt"><input type="radio" name="schnitt" value="Damen"><span>Damen</span></label>
+              <label class="schnitt"><input type="radio" name="schnitt" value="Herren" checked><span>Herren</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="wahl">
+            <legend>Größe</legend>
+            <div class="groessen">
+              <label class="groesse"><input type="radio" name="groesse" value="XS"><span>XS</span></label>
+              <label class="groesse"><input type="radio" name="groesse" value="S"><span>S</span></label>
+              <label class="groesse"><input type="radio" name="groesse" value="M" checked><span>M</span></label>
+              <label class="groesse"><input type="radio" name="groesse" value="L"><span>L</span></label>
+              <label class="groesse"><input type="radio" name="groesse" value="XL"><span>XL</span></label>
+              <label class="groesse"><input type="radio" name="groesse" value="XXL"><span>XXL</span></label>
+            </div>
+          </fieldset>
+
+          <p class="konfig-auswahl" id="konfig-auswahl">Glut, Herrenschnitt, Größe M</p>
+          <button class="knopf knopf-gross" type="submit">In den Warenkorb</button>
+          <p class="demo-notiz">Demo: Der Warenkorb zählt nur mit. Bestellt, bezahlt und gespeichert wird nichts.</p>
+
+          <ul class="konfig-fakten">
+            <li>5 Jahre Garantie</li>
+            <li>Reparatur ein Leben lang</li>
+            <li>Imprägnierung ohne PFC</li>
+          </ul>
+        </form>
+      </div>
+    </section>
+
+    <!-- Galerie -->
+    <section class="galerie dunkel" aria-labelledby="galerie-titel">
+      <div class="innen galerie-kopf">
+        <h2 class="titel" id="galerie-titel" data-reveal>Getestet bei Wetter, bei dem man eigentlich drinnen bleibt.</h2>
+      </div>
+
+      <div class="galerie-band" id="galerie-band" tabindex="0" role="region" aria-label="Galerie mit sieben Bildern, seitlich scrollen">
+        <figure class="galerie-bild" style="--r: 4 / 5;">
+          <div class="galerie-rahmen"><img src="../bilder/grat.avif" width="1000" height="1250" loading="lazy" alt="Person in oranger Jacke mit Eispickel auf einem verschneiten Grat, dahinter Wolken und Schneetreiben"></div>
+          <figcaption>Am Grat. Wind von vorn, Laune trotzdem gut.</figcaption>
+        </figure>
+        <figure class="galerie-bild" style="--r: 16 / 9;">
+          <div class="galerie-rahmen"><img src="../bilder/wald.avif" width="1920" height="1080" loading="lazy" alt="Person in oranger Jacke geht von hinten gesehen auf einem nassen Pfad durch dichten, nebligen Nadelwald"></div>
+          <figcaption>Zustieg durch den Bergwald, seit dem Parkplatz Regen.</figcaption>
+        </figure>
+        <figure class="galerie-bild" style="--r: 4 / 5;">
+          <div class="galerie-rahmen"><img src="../bilder/kapuze.avif" width="1000" height="1250" loading="lazy" alt="Frau lächelt unter der orangen Kapuze, die über ihrem Helm sitzt"></div>
+          <figcaption>Kapuze über dem Helm, Sicht trotzdem frei.</figcaption>
+        </figure>
+        <figure class="galerie-bild" style="--r: 3 / 2;">
+          <div class="galerie-rahmen"><img src="../bilder/huette.avif" width="1800" height="1200" loading="lazy" alt="Mann in oranger Jacke sitzt mit Tasse auf der Bank vor einer Steinhütte, es regnet, hinter dem Fenster brennt Licht"></div>
+          <figcaption>Angekommen. Die Jacke darf trocknen, der Tee nicht kalt werden.</figcaption>
+        </figure>
+        <figure class="galerie-bild" style="--r: 4 / 5;">
+          <div class="galerie-rahmen"><img src="../bilder/tropfen.avif" width="1000" height="1250" loading="lazy" alt="Wassertropfen auf orangem Stoff in Nahaufnahme"></div>
+          <figcaption>28.000 mm Wassersäule aus der Nähe.</figcaption>
+        </figure>
+        <figure class="galerie-bild" style="--r: 16 / 9;">
+          <div class="galerie-rahmen"><img src="../bilder/gipfel.avif" width="1920" height="1080" loading="lazy" alt="Person in oranger Jacke steht klein auf einem Felsgrat, um sie herum Sturmwolken und Gipfel"></div>
+          <figcaption>Oben. Der Wind kam von allen Seiten gleichzeitig.</figcaption>
+        </figure>
+        <figure class="galerie-bild" style="--r: 4 / 5;">
+          <div class="galerie-rahmen"><img src="../bilder/belueftung.avif" width="1000" height="1250" loading="lazy" alt="Arm hoch, offene Unterarmbelüftung an der orangen Jacke"></div>
+          <figcaption>Im Aufstieg: Belüftung auf.</figcaption>
+        </figure>
+      </div>
+
+      <div class="innen galerie-steuerung">
+        <p class="galerie-stand" aria-hidden="true">Bild <span id="galerie-nr">1</span> von 7</p>
+        <div class="galerie-knoepfe">
+          <button class="knopf-rand" type="button" id="galerie-zurueck">Zurück</button>
+          <button class="knopf-rand" type="button" id="galerie-weiter">Weiter</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vergleich -->
+    <section class="vergleich hell" id="vergleich" aria-labelledby="vergleich-titel">
+      <div class="innen">
+        <div class="vergleich-kopf">
+          <h2 class="titel" id="vergleich-titel" data-reveal>389 Euro gegen 79 Euro.</h2>
+          <p class="einleitung" data-reveal>Die Kaltfront neben einer einfachen Regenjacke für 79 Euro, mit Werten, wie sie in dieser Preisklasse üblich sind.</p>
+          <ul class="legende" aria-label="Legende">
+            <li class="legende-wir">Kaltfront 3L</li>
+            <li class="legende-die">Einfache Regenjacke</li>
+          </ul>
+        </div>
+
+        <div class="balken-block" id="balken-block">
+          <div class="vergleich-zeile">
+            <div class="vergleich-name">
+              <h3>Wassersäule</h3>
+              <p>mehr ist dichter</p>
+            </div>
+            <div class="balken-gruppe">
+              <div class="balken balken-wir" style="--w: 1;"><span class="balken-fuellung" aria-hidden="true"></span><span class="balken-wert"><span class="nur-vorlesen">Kaltfront 3L: </span>28.000 mm</span></div>
+              <div class="balken balken-die" style="--w: 0.286;"><span class="balken-fuellung" aria-hidden="true"></span><span class="balken-wert"><span class="nur-vorlesen">Einfache Regenjacke: </span>8.000 mm</span></div>
+            </div>
+          </div>
+          <div class="vergleich-zeile">
+            <div class="vergleich-name">
+              <h3>Atmungsaktivität</h3>
+              <p>RET-Wert, weniger ist besser</p>
+            </div>
+            <div class="balken-gruppe">
+              <div class="balken balken-wir" style="--w: 0.222;"><span class="balken-fuellung" aria-hidden="true"></span><span class="balken-wert"><span class="nur-vorlesen">Kaltfront 3L: </span>RET 4</span></div>
+              <div class="balken balken-die" style="--w: 1;"><span class="balken-fuellung" aria-hidden="true"></span><span class="balken-wert"><span class="nur-vorlesen">Einfache Regenjacke: </span>RET 18</span></div>
+            </div>
+          </div>
+          <div class="vergleich-zeile">
+            <div class="vergleich-name">
+              <h3>Gewicht</h3>
+              <p>Herren M, weniger ist leichter</p>
+            </div>
+            <div class="balken-gruppe">
+              <div class="balken balken-wir" style="--w: 0.711;"><span class="balken-fuellung" aria-hidden="true"></span><span class="balken-wert"><span class="nur-vorlesen">Kaltfront 3L: </span>398 g</span></div>
+              <div class="balken balken-die" style="--w: 1;"><span class="balken-fuellung" aria-hidden="true"></span><span class="balken-wert"><span class="nur-vorlesen">Einfache Regenjacke: </span>560 g</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="vergleich-fuss">
+          <table class="vergleich-tabelle" data-reveal>
+            <caption>Außerdem</caption>
+            <thead>
+              <tr><th scope="col"><span class="nur-vorlesen">Merkmal</span></th><th scope="col">Kaltfront 3L</th><th scope="col">Für 79 Euro</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Nähte</th><td>alle verschweißt und getaped</td><td>nur an den Schultern getaped</td></tr>
+              <tr><th scope="row">Kapuze</th><td>helmtauglich, 3 Zugpunkte</td><td>ein Gummizug</td></tr>
+              <tr><th scope="row">Garantie</th><td>5 Jahre, Reparatur ein Leben lang</td><td>2 Jahre gesetzlich</td></tr>
+            </tbody>
+          </table>
+          <p class="rechnung" data-reveal>Hält die günstige zwei Winter, kaufst du sie in zehn Jahren fünfmal. Macht 395 Euro, und nass warst du trotzdem.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stimmen -->
+    <section class="stimmen dunkel" aria-labelledby="stimmen-titel">
+      <div class="innen stimmen-raster">
+        <div class="stimmen-bild">
+          <img data-parallaxe="0.08" src="../bilder/huette.avif" width="1800" height="1200" loading="lazy" alt="Mann in oranger Jacke sitzt im Regen vor einer Berghütte und hält eine Tasse">
+        </div>
+        <div class="stimmen-inhalt">
+          <h2 class="titel" id="stimmen-titel" data-reveal>Was Leute sagen, die sie draußen getragen haben.</h2>
+          <figure class="stimme stimme-gross" data-reveal>
+            <span class="sterne" role="img" aria-label="5 von 5 Sternen"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8Z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8Z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8Z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8Z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8Z"/></svg></span>
+            <blockquote><p>Drei Tage Hüttentour im Dauerregen. Abends war nur nass, was ich selbst reingeschwitzt hatte, und das war erstaunlich wenig.</p></blockquote>
+            <figcaption><strong>Miriam</strong>, Bergführerin aus Garmisch</figcaption>
+          </figure>
+          <figure class="stimme" data-reveal>
+            <span class="sterne" role="img" aria-label="5 von 5 Sternen"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8Z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8Z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8Z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8Z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8Z"/></svg></span>
+            <blockquote><p>Die Brusttaschen gehen auch mit Klettergurt auf. Klingt banal, bis du es zum ersten Mal am Stand brauchst.</p></blockquote>
+            <figcaption><strong>Tobias</strong>, klettert jedes Wochenende im Allgäu</figcaption>
+          </figure>
+          <figure class="stimme" data-reveal>
+            <span class="sterne" role="img" aria-label="4 von 5 Sternen"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8Z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8Z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8Z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8Z"/></svg><svg class="stern-leer" viewBox="0 0 20 20" aria-hidden="true"><path d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8Z"/></svg></span>
+            <blockquote><p>Leicht, dicht, Kapuze passt. Einen Stern ziehe ich ab, weil meine Basalt im Nebel unsichtbar ist. Nehmt Glut.</p></blockquote>
+            <figcaption><strong>Aylin</strong>, Hüttenwirtin auf 1.900 Metern</figcaption>
+          </figure>
+          <p class="stimmen-notiz">Erfundene Stimmen für diese Beispielseite.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fragen -->
+    <section class="fragen hell" id="fragen" aria-labelledby="fragen-titel">
+      <div class="innen fragen-raster">
+        <h2 class="titel" id="fragen-titel" data-reveal>Fragen, die wir oft hören.</h2>
+        <div class="fragen-liste">
+          <details>
+            <summary>Ist die Kaltfront wirklich wasserdicht?</summary>
+            <div class="antwort"><p>Ja. Die Membran hält 28.000 mm Wassersäule, und alle Nähte sind verschweißt und getaped. Nass wird es nur, wenn der Regen von oben in den Kragen läuft. Dafür gibt es die Kapuze.</p></div>
+          </details>
+          <details>
+            <summary>Passt eine Daunenjacke darunter?</summary>
+            <div class="antwort"><p>Eine dünne Daunen- oder Fleecejacke passt drunter, ohne dass es an den Schultern spannt. Liegst du zwischen zwei Größen und trägst im Winter viel drunter, nimm die größere.</p></div>
+          </details>
+          <details>
+            <summary>Was unterscheidet Damen- und Herrenschnitt?</summary>
+            <div class="antwort"><p>Der Damenschnitt ist an der Taille schmaler, an der Hüfte etwas weiter und hat kürzere Ärmel. Material, Kapuze, Taschen und Belüftung sind gleich.</p></div>
+          </details>
+          <details>
+            <summary>Wie wasche ich die Jacke?</summary>
+            <div class="antwort"><p>Bei 30 Grad mit Flüssigwaschmittel und ohne Weichspüler. Danach 20 Minuten auf niedriger Stufe in den Trockner. Die Wärme frischt die Imprägnierung auf.</p></div>
+          </details>
+          <details>
+            <summary>Was heißt Imprägnierung ohne PFC?</summary>
+            <div class="antwort"><p>Wasser perlt ab, ohne dass wir per- und polyfluorierte Chemikalien einsetzen. Die bauen sich in der Natur kaum ab, und genau da willst du mit der Jacke ja hin.</p></div>
+          </details>
+          <details>
+            <summary>Was passiert, wenn etwas kaputtgeht?</summary>
+            <div class="antwort"><p>Auf Material und Verarbeitung gibt es fünf Jahre Garantie. Danach reparieren wir die Jacke ein Leben lang zum Selbstkostenpreis, in unserer Werkstatt in Sonthofen.</p></div>
+          </details>
+          <details>
+            <summary>Kann ich die Jacke hier wirklich kaufen?</summary>
+            <div class="antwort"><p>Nein. Gratwind gibt es nicht, diese Seite ist ein Beispiel. Der Warenkorb zählt nur mit, und das Formular verschickt nichts.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter dunkel" aria-labelledby="newsletter-titel">
+      <div class="newsletter-bild" aria-hidden="true">
+        <img data-parallaxe="0.12" src="../bilder/wald.avif" width="1920" height="1080" loading="lazy" alt="">
+      </div>
+      <div class="innen newsletter-inhalt">
+        <h2 class="titel" id="newsletter-titel" data-reveal>Wetterbericht fürs Postfach.</h2>
+        <p data-reveal>Einmal im Monat eine Tour, ein Reparatur-Tipp und Bescheid, wenn es Restposten gibt. Öfter schreiben wir nicht, wir sind lieber draußen.</p>
+        <form class="newsletter-form" id="newsletter-form" novalidate data-reveal>
+          <label for="nl-mail">E-Mail-Adresse</label>
+          <div class="newsletter-zeile">
+            <input id="nl-mail" name="email" type="email" autocomplete="email" inputmode="email" placeholder="du@beispiel.de" aria-describedby="nl-meldung nl-notiz">
+            <button class="knopf" type="submit">Eintragen</button>
+          </div>
+          <p class="nl-meldung" id="nl-meldung" role="status" aria-live="polite"></p>
+          <p class="nl-notiz" id="nl-notiz">Demo: Es wird nichts verschickt und nichts gespeichert.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fuss dunkel">
+    <div class="innen fuss-raster">
+      <div class="fuss-marke">
+        <a class="logo" href="#oben" aria-label="Gratwind, nach oben">
+          <svg class="logo-zeichen" viewBox="0 0 34 20" aria-hidden="true"><path d="M1.5 18.5 8.5 7.5l4 5.2L19 2l6.4 10.4 3-3.4 4.1 9.5"/></svg>
+          <span class="logo-wort">Gratwind</span>
+        </a>
+        <p class="fuss-satz">Für Tage, an denen andere umdrehen.</p>
+      </div>
+      <ul class="fuss-hinweise">
+        <li><strong>Gratwind gibt es nicht.</strong> Marke, Jacke, Preise und Stimmen sind erfunden.</li>
+        <li>Diese Seite ist ein Beispiel (Paket Mittel) von <a href="https://flx-357.github.io/PersonalWebsite-Neu/">Felix Bettenworth</a>.</li>
+        <li>Fotos und Videos sind mit KI erstellt (Nano Banana 3 und Happy Wan über Higgsfield).</li>
+        <li>Warenkorb und Formulare verschicken nichts.</li>
+      </ul>
+      <a class="text-link fuss-hoch" href="#oben">Nach oben</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
